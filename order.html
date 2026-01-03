@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Page</title>
+    <style>
+body{
+    font-family:Arial;
+    padding:20px;
+}
+input,select,textarea{
+    width:100%;
+    padding:8px;
+    margin:5px 0;
+}
+input[type=submit],input[type=reset]{
+    width:auto;
+    background:#d28819;
+    color:white;
+    border:none;
+    padding:8px 15px;
+}
+h2{
+    color:#d28519;
+}
+</style>
+
+
+</head>
+
+<body>
+
+    <h2>Place Your Order</h2>
+    <hr>
+
+    <form>
+
+        <label>Customer Name:</label><br>
+        <input type="text" name="cname"><br><br>
+        <label>Customer Number:</label><br>
+        <input type="number" name="cnumber"><br><br>
+
+        <label>Food Item:</label><br>
+        <select name="food">
+            <option>Select Item</option>
+            <option>Pizza</option>
+            <option>Burger</option>
+            <option>Bavegeres</option>
+            <option>Deserts</option>
+            <option>North indian</option>
+        </select><br><br>
+
+        
+        <label>Address:</label><br>
+        <textarea name="address" ></textarea><br><br>
+
+        <input type="submit" value="Place Order">
+        <input type="reset" value="Clear">
+    </form>
+
+</body>
+</html>

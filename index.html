@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Delivery System</title>
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            height:100vh;
+        }
+
+        /* Main container */
+        .container{
+            display:flex;
+            flex-direction:column;
+            height:100%;
+        }
+
+        /* Top section (20%) */
+        .top{
+            height:20%;
+            display:flex;
+        }
+
+        .logo{
+            width:20%;
+            border-right:1px solid #ccc;
+        }
+
+        .title{
+            width:70%;
+            border-right:1px solid #ccc;
+        }
+
+        .login{
+            width:10%;
+        }
+
+        /* Bottom section (80%) */
+        .bottom{
+            height:80%;
+            display:flex;
+        }
+
+        .menu{
+            width:20%;
+            border-right:1px solid #ccc;
+        }
+
+        .content{
+            width:80%;
+        }
+
+        iframe{
+            width:100%;
+            height:100%;
+            border:none;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <!-- TOP ROW -->
+    <div class="top">
+        <div class="logo">
+            <iframe src="logo.html"></iframe>
+        </div>
+
+        <div class="title">
+            <iframe src="frame.html"></iframe>
+        </div>
+
+        <div class="login">
+            <iframe src="loginbutton.html"></iframe>
+        </div>
+    </div>
+
+    <!-- BOTTOM ROW -->
+    <div class="bottom">
+        <div class="menu">
+            <iframe src="option.html"></iframe>
+        </div>
+
+        <div class="content">
+            <iframe src="blank.html" name="content"></iframe>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
